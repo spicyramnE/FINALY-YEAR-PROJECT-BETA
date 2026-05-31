@@ -1,0 +1,23 @@
+.dashboard-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dashboard-main {
+  width: 100%;
+}
+
+.dashboard-feed {
+  width: 100%;
+  height: 450px;
+}
+
+.loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 1.25rem;
+  color: var(--text-muted);
+}
